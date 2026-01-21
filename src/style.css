@@ -17,3 +17,113 @@ img {
 }
 
 /* Add your styles below */
+main {
+  background-color: #1e1e1e;
+  padding: 30px;
+}
+
+/* Header */
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #000000;
+}
+
+h1 {
+  color: green;
+}
+
+.logo {
+  width: 120px;
+  padding: 30px;
+}
+
+nav > a {
+  gap: 20px;
+  padding: 30px;
+  color: #ffffff;
+  text-decoration: none;
+}
+nav > a:hover {
+  color: green;
+}
+/* Playlists */
+h2 {
+  font-size: 1.5rem;
+  gap: 20px;
+  padding: 30px;
+  color: green;
+}
+.playlist-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  padding: 30px;
+}
+
+.playlist-img {
+  height: 100px;
+  width: 100px;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.playlist-li {
+  display: flex;
+  flex-direction: row;
+  background-color: #000000;
+  border-radius: 4px;
+  align-items: center;
+  gap: 15px;
+}
+
+.playlist-title {
+  color: #ffffff;
+  font-weight: bold;
+}
+
+/* Albums */
+.album-li {
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: #000000;
+}
+
+.album-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 30px;
+}
+
+.song-title {
+  font-weight: bold;
+  color: #ffffff;
+}
+.song-artist {
+  font-size: 0.9rem;
+  color: #ffffff;
+}
+
+.album-img {
+  border-radius: 4px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding-bottom: 20px;
+  padding-top: 20px;
+  background-color: #1e1e1e;
+  color: #ffffff;
+}
+
+.url-link {
+  color: green;
+  text-decoration: none;
+}
