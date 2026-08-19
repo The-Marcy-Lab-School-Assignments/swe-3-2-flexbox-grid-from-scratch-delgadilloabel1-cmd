@@ -16,4 +16,155 @@ img {
   width: 100%;
 }
 
-/* Add your styles below */
+/* ---------- CSS Variables ----------- */
+
+:root {
+  --color-bg: #1e1e1e;
+  --color-bg-dark: #000000;
+  --color-text: #ffffff;
+  --color-accent: #1db954;
+}
+
+/* ---------- Main ----------- */
+
+main {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  background-color: var(--color-bg);
+  padding: 30px;
+}
+
+/* ---------- Header ----------- */
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--color-bg-dark);
+}
+
+h1 {
+  color: var(--color-accent);
+}
+
+.logo {
+  width: 120px;
+  padding: 30px;
+}
+
+/* ---------- Navigation ----------- */
+
+nav {
+  display: flex;
+  padding-right: 30px;
+}
+
+nav ul {
+  display: flex;
+  gap: 30px;
+}
+
+nav a {
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--color-accent);
+}
+
+/* ---------- Section Titles ----------- */
+
+h2 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: var(--color-accent);
+}
+
+/* ---------- Playlists ----------- */
+
+.playlist-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.playlist-li {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 15px;
+  background-color: var(--color-bg-dark);
+  border-radius: 4px;
+}
+
+.playlist-li figure {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.playlist-img {
+  height: 100px;
+  width: 100px;
+  border-radius: 4px;
+  padding: 8px;
+}
+
+.playlist-title {
+  color: var(--color-text);
+  font-weight: bold;
+}
+
+/* ---------- Albums ----------- */
+
+.album-list {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.album-li {
+  width: 180px;
+  padding: 15px;
+  border-radius: 8px;
+  background-color: var(--color-bg-dark);
+}
+
+.album-li figure {
+  display: flex;
+  flex-direction: column;
+}
+
+.album-img {
+  border-radius: 4px;
+}
+
+.song-title {
+  display: block;
+  font-weight: bold;
+  color: var(--color-text);
+}
+
+.song-artist {
+  display: block;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
+/* ---------- Footer ----------- */
+
+footer {
+  text-align: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+
+.url-link {
+  color: var(--color-accent);
+  text-decoration: none;
+}
